@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nạp dữ liệu mẫu · Theo dấu văn chương</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <script type="module" src="../js/tools/seed.js"></script>
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container section">
+    <h1>Công cụ nạp dữ liệu mẫu</h1>
+    <p class="muted">Dành cho nhóm phát triển, chỉ tài khoản quản trị dùng được. Công cụ đọc các file trong thư mục <code>data/</code>, kiểm tra lỗi, rồi ghi vào Firestore.</p>
+    <p class="alert">Tác phẩm có cùng id sẽ bị GHI ĐÈ, kể cả các địa danh đã được duyệt qua yêu cầu. Chỉ nạp lại khi chưa bắt đầu duyệt yêu cầu thật, hoặc đã chép địa danh đó vào file JSON.</p>
+    <div class="row">
+      <button id="check-btn" class="btn btn-outline" type="button" disabled>1. Đọc và kiểm tra</button>
+      <button id="import-btn" class="btn" type="button" disabled>2. Nạp vào Firestore</button>
+    </div>
+    <p id="summary"></p>
+    <div id="table-box" class="table-wrap section"></div>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang cá nhân · Theo dấu văn chương</title>
+  <link rel="stylesheet" href="css/global.css">
+  <script type="module" src="js/pages/profile.js"></script>
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container section">
+    <h1>Trang cá nhân</h1>
+    <div class="split">
+      <section class="panel">
+        <h2>Tài khoản</h2>
+        <p>Email: <strong id="email"></strong></p>
+        <p>Vai trò: <span id="role" class="badge"></span> · Tham gia: <span id="joined"></span></p>
+        <form id="profile-form" class="form" novalidate>
+          <label class="field">Tên hiển thị<input name="displayName" maxlength="50" autocomplete="name"><small class="field-error"></small></label>
+          <button id="save-btn" class="btn" type="submit">Lưu thay đổi</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Thống kê của tôi</h2>
+        <div id="stats" class="stats"></div>
+        <p class="row section">
+          <a class="btn btn-outline" href="manage.html">Yêu cầu của tôi</a>
+          <a class="btn btn-outline" href="favorites.html">Hành trình văn học</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+</body>
+</html>

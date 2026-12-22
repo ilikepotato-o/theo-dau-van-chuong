@@ -1,0 +1,12 @@
+{
+  "_huongDan": [
+    "File riêng của Thành viên 2: chỉ người này sửa file, nên không bị xung đột khi gộp code trên GitHub.",
+    "Vùng phụ trách để không trùng nhau: Tây Bắc, Việt Bắc và Bắc Trung Bộ. Mục tiêu: 10 tác phẩm.",
+    "Mỗi tác phẩm chép theo đúng mẫu trong data/seed.json, thêm vào mảng works bên dưới (các tác phẩm cách nhau bởi dấu phẩy).",
+    "id: chữ thường không dấu, nối bằng dấu -, không trùng file khác. genre, period, province viết đúng như js/constants.js.",
+    "Tọa độ: tra trên Google Maps hoặc OpenStreetMap (chuột phải → copy tọa độ). Chắc chắn thì accuracy = exact, ước lượng thì approx.",
+    "Trích đoạn: chép đúng từ SGK hoặc sách in, tối đa 1000 ký tự, ghi rõ nguồn. Không bịa, không chép từ trang web không rõ nguồn.",
+    "Gợi ý tác phẩm để tìm hiểu (tự kiểm chứng bối cảnh trước khi nhập): Người lái đò Sông Đà (Nguyễn Tuân); Lặng lẽ Sa Pa (Nguyễn Thành Long); Tiếng hát con tàu (Chế Lan Viên); Những ngôi sao xa xôi (Lê Minh Khuê)."
+  ],
+  "works": []
+}

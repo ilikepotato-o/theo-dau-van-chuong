@@ -1,0 +1,19 @@
+# Thư viện cài bằng npm (dự án không dùng, chặn phòng khi có người lỡ cài)
+node_modules/
+
+# File hệ thống và trình soạn thảo
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.idea/
+
+# Biến môi trường và khóa bí mật: KHÔNG BAO GIỜ đưa lên GitHub
+.env
+.env.*
+*firebase-adminsdk*.json
+service-account*.json
+serviceAccountKey.json
+
+# Lưu ý: js/firebase-config.js VẪN được đưa lên vì GitHub Pages cần nó để chạy.
+# apiKey của Firebase web không phải khóa bí mật (xem docs/huong-dan-firebase.md, mục 9).

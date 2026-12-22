@@ -1,0 +1,277 @@
+{
+  "_huongDan": [
+    "10 tác phẩm mẫu trong SGK Ngữ văn. Nạp bằng trang tools/seed.html (đăng nhập tài khoản quản trị trước).",
+    "Mọi tọa độ đều là ƯỚC LƯỢNG (accuracy = approx), cần kiểm chứng trên bản đồ. Chắc chắn rồi thì đổi accuracy thành exact.",
+    "excerpt để trống: chép trích đoạn từ SGK hoặc sách in (tối đa 1000 ký tự), rồi sửa source thành tên sách, NXB, năm, trang.",
+    "Các trường bắt đầu bằng dấu _ chỉ là ghi chú cho người nhập liệu, công cụ nạp sẽ bỏ qua."
+  ],
+  "works": [
+    {
+      "id": "chi-pheo",
+      "title": "Chí Phèo",
+      "author": "Nam Cao",
+      "genre": "Truyện ngắn",
+      "period": "Đầu thế kỷ XX – 1945",
+      "year": 1941,
+      "summary": "Chí Phèo vốn là anh canh điền hiền lành ở làng Vũ Đại. Bị bá Kiến đẩy vào tù, Chí trở về thành kẻ say rượu, rạch mặt ăn vạ và làm tay sai cho chính kẻ đã hại mình. Tình thương của Thị Nở đánh thức khát vọng làm người lương thiện, nhưng bị cự tuyệt, Chí đâm chết bá Kiến rồi tự sát.",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS2AbKKTnHKaGiLzw1Nn0GTk5dnv_fA6YchZYRabnI4kDAbcxqsU4qOHKu&s=10",
+      "inTextbook": true,
+      "featured": true,
+      "places": [
+        {
+          "storyName": "làng Vũ Đại",
+          "realName": "làng Đại Hoàng, xã Hòa Hậu, huyện Lý Nhân cũ (quê Nam Cao)",
+          "province": "Ninh Bình",
+          "lat": 20.52,
+          "lng": 106.1,
+          "fictional": true,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang",
+          "_kiemChung": "Vũ Đại là tên hư cấu. Tọa độ đặt ước lượng ở khu vực làng Đại Hoàng, cần kiểm chứng."
+        }
+      ]
+    },
+    {
+      "id": "hai-dua-tre",
+      "title": "Hai đứa trẻ",
+      "author": "Thạch Lam",
+      "genre": "Truyện ngắn",
+      "period": "Đầu thế kỷ XX – 1945",
+      "year": 1938,
+      "summary": "Hai chị em Liên và An trông một gian hàng tạp hóa nhỏ ở phố huyện nghèo. Từ chiều tối đến đêm, hai đứa trẻ lặng lẽ quan sát những kiếp người lam lũ quanh mình và cố thức để được nhìn chuyến tàu đêm đi qua. Chuyến tàu từ Hà Nội mang theo chút ánh sáng của một thế giới khác, khác hẳn cuộc sống tẻ nhạt nơi phố huyện.",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoV9YOitmIk0GNjdUmn8KkbP-0cFWTc0ywgZ83QEM4MfoBNf8mUBCLIt7m&s=10",
+      "inTextbook": true,
+      "featured": false,
+      "places": [
+        {
+          "storyName": "phố huyện (truyện không nêu tên)",
+          "realName": "phố huyện Cẩm Giàng, nơi Thạch Lam sống thời nhỏ",
+          "province": "Hải Phòng",
+          "lat": 20.95,
+          "lng": 106.22,
+          "fictional": true,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang",
+          "_kiemChung": "Cẩm Giàng thuộc Hải Dương cũ, nay thuộc Hải Phòng. Tọa độ ước lượng quanh ga Cẩm Giàng."
+        }
+      ]
+    },
+    {
+      "id": "vo-chong-a-phu",
+      "title": "Vợ chồng A Phủ",
+      "author": "Tô Hoài",
+      "genre": "Truyện ngắn",
+      "period": "1945 – 1975",
+      "year": 1952,
+      "summary": "Mị, cô gái trẻ đẹp ở Hồng Ngài, bị bắt về làm con dâu gạt nợ nhà thống lý Pá Tra và sống như nô lệ. A Phủ vì đánh con quan nên cũng thành người ở trừ nợ cho nhà thống lý. Một đêm đông, thấy A Phủ bị trói đứng chờ chết, Mị cắt dây cứu A Phủ rồi cùng chạy trốn đến Phiềng Sa, nơi họ được giác ngộ cách mạng.",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuBFPYi_R1aklFwJloQ1NZb9snVtmfNgSXmaPnhjx_PSMvnw8ErW-3HuoX&s=10",
+      "inTextbook": true,
+      "featured": true,
+      "places": [
+        {
+          "storyName": "Hồng Ngài",
+          "realName": "Hồng Ngài, huyện Bắc Yên cũ",
+          "province": "Sơn La",
+          "lat": 21.23,
+          "lng": 104.38,
+          "fictional": false,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang",
+          "_kiemChung": "Đơn vị hành chính cấp xã đã sắp xếp lại năm 2025, cần tra tên xã mới và kiểm chứng tọa độ."
+        }
+      ]
+    },
+    {
+      "id": "tay-tien",
+      "title": "Tây Tiến",
+      "author": "Quang Dũng",
+      "genre": "Thơ",
+      "period": "1945 – 1975",
+      "year": 1948,
+      "summary": "Bài thơ là nỗi nhớ của nhà thơ về đoàn binh Tây Tiến, đơn vị hoạt động ở vùng biên giới Việt – Lào những năm đầu kháng chiến chống Pháp. Thiên nhiên miền Tây hiện lên vừa hùng vĩ, hiểm trở vừa thơ mộng. Người lính Tây Tiến được khắc họa với vẻ đẹp hào hoa, lãng mạn và bi tráng.",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRscDxMtOaJrhsJvmOZ-XQSO5U7-ImRaXS2_gZ-8EWXGQ&s=10",
+      "inTextbook": true,
+      "featured": true,
+      "places": [
+        {
+          "storyName": "Mường Lát",
+          "realName": "Mường Lát",
+          "province": "Thanh Hóa",
+          "lat": 20.53,
+          "lng": 104.61,
+          "fictional": false,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang"
+        },
+        {
+          "storyName": "Mai Châu",
+          "realName": "Mai Châu (thuộc Hòa Bình cũ)",
+          "province": "Phú Thọ",
+          "lat": 20.66,
+          "lng": 105.08,
+          "fictional": false,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang"
+        }
+      ]
+    },
+    {
+      "id": "ai-da-dat-ten-cho-dong-song",
+      "title": "Ai đã đặt tên cho dòng sông?",
+      "author": "Hoàng Phủ Ngọc Tường",
+      "genre": "Kí – tùy bút",
+      "period": "Sau 1975",
+      "year": 1981,
+      "summary": "Bút kí ca ngợi vẻ đẹp của sông Hương từ thượng nguồn, qua kinh thành Huế rồi đổ ra biển. Tác giả khám phá dòng sông dưới nhiều góc nhìn: địa lý, lịch sử, văn hóa và thi ca. Sông Hương hiện lên gắn bó mật thiết với lịch sử và tâm hồn người Huế.",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSerAn_i7zdMMiLz__HmLTffYlchdHq_dP2MMVX48i_uL3_qb_5IRxPm9I&s=10",
+      "inTextbook": true,
+      "featured": true,
+      "places": [
+        {
+          "storyName": "sông Hương",
+          "realName": "sông Hương, đoạn chảy qua thành phố Huế",
+          "province": "Huế",
+          "lat": 16.468,
+          "lng": 107.59,
+          "fictional": false,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang",
+          "_kiemChung": "Tọa độ ước lượng gần cầu Trường Tiền."
+        }
+      ]
+    },
+    {
+      "id": "trang-giang",
+      "title": "Tràng giang",
+      "author": "Huy Cận",
+      "genre": "Thơ",
+      "period": "Đầu thế kỷ XX – 1945",
+      "year": 1939,
+      "summary": "Bài thơ in trong tập Lửa thiêng, vẽ nên cảnh sông nước mênh mông, hiu quạnh lúc chiều tà. Qua cảnh vật, nhà thơ bộc lộ nỗi buồn cô đơn trước vũ trụ rộng lớn và tình yêu quê hương đất nước thầm kín.",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN1Qi2H62xwbp1QooGhfGBeLr0xJQt8qQNE_ma9UpGb-QGvMwmyMkM5osn&s=10",
+      "inTextbook": true,
+      "featured": false,
+      "places": [
+        {
+          "storyName": "tràng giang (bài thơ không nêu tên sông)",
+          "realName": "sông Hồng, khu vực bến Chèm",
+          "province": "Hà Nội",
+          "lat": 21.085,
+          "lng": 105.775,
+          "fictional": false,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang",
+          "_kiemChung": "Nguồn cảm hứng từ sông Hồng ở bến Chèm theo lời kể của tác giả; cần tìm tài liệu để ghi nguồn."
+        }
+      ]
+    },
+    {
+      "id": "day-thon-vi-da",
+      "title": "Đây thôn Vĩ Dạ",
+      "author": "Hàn Mặc Tử",
+      "genre": "Thơ",
+      "period": "Đầu thế kỷ XX – 1945",
+      "year": 1938,
+      "summary": "Bài thơ mở đầu bằng một câu hỏi vừa như lời trách, vừa như lời mời về thăm thôn Vĩ. Cảnh thôn Vĩ Dạ buổi sớm, dòng sông đêm trăng và hình ảnh người xứ Huế hiện lên đẹp mà xa vời. Bài thơ thể hiện tình yêu thiên nhiên, cuộc đời và nỗi khắc khoải của một tâm hồn tha thiết sống.",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2Thgs2xUKyU_D1DFctN1IA1Sl9rgTPmGL6eMpDb5_cC8itpKDm4W4LMI&s=10",
+      "inTextbook": true,
+      "featured": false,
+      "places": [
+        {
+          "storyName": "thôn Vĩ Dạ",
+          "realName": "Vĩ Dạ, bên bờ sông Hương",
+          "province": "Huế",
+          "lat": 16.475,
+          "lng": 107.605,
+          "fictional": false,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang"
+        }
+      ]
+    },
+    {
+      "id": "viet-bac",
+      "title": "Việt Bắc",
+      "author": "Tố Hữu",
+      "genre": "Thơ",
+      "period": "1945 – 1975",
+      "year": 1954,
+      "summary": "Bài thơ ra đời năm 1954, khi các cơ quan Trung ương rời chiến khu Việt Bắc về Hà Nội. Theo lối đối đáp giữa \"mình\" và \"ta\", bài thơ gợi lại những kỷ niệm kháng chiến gian khổ mà nghĩa tình giữa người cán bộ và nhân dân Việt Bắc.",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoop8O5qjrfmrBos5VrnEkcx1Hn2mVFas9f0kQ6FMvcqmopk4hAfp75AEh&s=10",
+      "inTextbook": true,
+      "featured": true,
+      "places": [
+        {
+          "storyName": "Tân Trào",
+          "realName": "khu di tích Tân Trào",
+          "province": "Tuyên Quang",
+          "lat": 21.78,
+          "lng": 105.43,
+          "fictional": false,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang"
+        }
+      ]
+    },
+    {
+      "id": "dat-rung-phuong-nam",
+      "title": "Đất rừng phương Nam",
+      "author": "Đoàn Giỏi",
+      "genre": "Tiểu thuyết",
+      "period": "1945 – 1975",
+      "year": 1957,
+      "summary": "Tiểu thuyết kể về hành trình lưu lạc của cậu bé An qua vùng sông nước, rừng U Minh những năm đầu kháng chiến chống Pháp. Qua mắt An, thiên nhiên và con người Nam Bộ hiện lên phong phú, hào sảng và giàu lòng yêu nước. Đoạn trích \"Sông nước Cà Mau\" trong SGK tả kênh rạch chằng chịt và cảnh chợ Năm Căn.",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwZtPWRHdofpAf6a_uijcQ0tY3i5tE3ifsHnaHnChCsjN-suOsvFGGMgU&s=10",
+      "inTextbook": true,
+      "featured": true,
+      "places": [
+        {
+          "storyName": "chợ Năm Căn",
+          "realName": "Năm Căn",
+          "province": "Cà Mau",
+          "lat": 8.76,
+          "lng": 104.99,
+          "fictional": false,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang"
+        }
+      ]
+    },
+    {
+      "id": "qua-deo-ngang",
+      "title": "Qua Đèo Ngang",
+      "author": "Bà Huyện Thanh Quan",
+      "genre": "Thơ",
+      "period": "Văn học trung đại",
+      "year": null,
+      "summary": "Bài thơ thất ngôn bát cú Đường luật tả cảnh Đèo Ngang lúc chiều tà: núi đèo hoang sơ, thưa thớt bóng người. Qua cảnh vật, nữ sĩ bộc lộ nỗi nhớ nước, thương nhà và nỗi cô đơn của người lữ khách.",
+      "coverUrl": "https://goiy.vn/wp-content/uploads/2022/01/qua-deo-ngang-ba-huyen-thanh-quan.jpg",
+      "inTextbook": true,
+      "featured": false,
+      "places": [
+        {
+          "storyName": "Đèo Ngang",
+          "realName": "Đèo Ngang, ranh giới Hà Tĩnh và Quảng Bình cũ (nay thuộc Quảng Trị)",
+          "province": "Hà Tĩnh",
+          "lat": 17.96,
+          "lng": 106.47,
+          "fictional": false,
+          "accuracy": "approx",
+          "excerpt": "",
+          "source": "CẦN BỔ SUNG: tên sách, NXB, năm, trang",
+          "_kiemChung": "Đèo nằm trên ranh giới hai tỉnh; nhóm thống nhất chọn Hà Tĩnh hay Quảng Trị."
+        }
+      ]
+    }
+  ]
+}

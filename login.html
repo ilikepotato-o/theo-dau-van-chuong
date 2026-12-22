@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập · Theo dấu văn chương</title>
+  <link rel="stylesheet" href="css/global.css">
+  <script type="module" src="js/pages/login.js"></script>
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container">
+    <section class="panel auth-card">
+      <h1>Đăng nhập</h1>
+      <p class="muted">Đăng nhập để lưu hành trình, viết cảm nhận và gửi địa danh mới.</p>
+      <p id="form-alert" class="alert" role="alert"></p>
+
+      <!-- novalidate: tắt kiểm tra mặc định của trình duyệt để tự kiểm tra bằng JavaScript -->
+      <form id="login-form" class="form" novalidate>
+        <label class="field">Email
+          <input id="email" type="email" autocomplete="email">
+          <small class="field-error"></small>
+        </label>
+        <label class="field">Mật khẩu
+          <input id="password" type="password" autocomplete="current-password">
+          <small class="field-error"></small>
+        </label>
+        <button id="submit-btn" class="btn" type="submit">Đăng nhập</button>
+      </form>
+
+      <p>Chưa có tài khoản? <a href="register.html">Đăng ký ngay</a></p>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+</body>
+</html>

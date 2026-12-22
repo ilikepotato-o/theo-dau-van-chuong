@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gửi yêu cầu địa danh · Theo dấu văn chương</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="css/global.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script type="module" src="js/pages/create-edit.js"></script>
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container section">
+    <h1 id="page-title">Gửi yêu cầu thêm địa danh</h1>
+    <p class="muted">Quản trị viên kiểm tra yêu cầu trước khi địa danh hiện trên bản đồ. Bấm lên bản đồ để chọn vị trí, có thể kéo ghim để chỉnh.</p>
+    <div id="page-state"></div>
+
+    <form id="request-form" class="split map-first" novalidate> <!-- name của mỗi ô trùng tên trường trong Firestore -->
+      <div class="panel form">
+        <label class="field">Tác phẩm *<select name="workId"></select><small class="field-error"></small></label>
+        <label class="field">Tên trong tác phẩm * (ví dụ: làng Vũ Đại)<input name="storyName" maxlength="200"><small class="field-error"></small></label>
+        <label class="check"><input name="fictional" type="checkbox"> Đây là tên hư cấu</label>
+        <label class="field">Nguyên mẫu ngoài đời (ví dụ: làng Đại Hoàng, Lý Nhân)<input name="realName" maxlength="200"><small class="field-error"></small></label>
+        <div class="form-grid">
+          <label class="field">Nay thuộc tỉnh, thành *<select name="province"></select><small class="field-error"></small></label>
+          <label class="field">Độ chính xác<select name="accuracy"><option value="exact">Chính xác</option><option value="approx">Ước lượng</option></select></label>
+          <label class="field">Vĩ độ *<input name="lat" type="number" step="any"><small class="field-error"></small></label>
+          <label class="field">Kinh độ *<input name="lng" type="number" step="any"><small class="field-error"></small></label>
+        </div>
+        <p id="geo-hint" class="muted"></p>
+        <label class="field">Trích đoạn (tối đa 1000 ký tự)<textarea name="excerpt" maxlength="1000"></textarea><small class="field-error"></small></label>
+        <label class="field">Nguồn * (tên sách, NXB, năm, trang)<input name="source" maxlength="300"><small class="field-error"></small></label>
+        <label class="field">Lời nhắn cho quản trị viên<input name="note" maxlength="300"></label>
+        <button id="submit-btn" class="btn" type="submit">Gửi yêu cầu</button>
+      </div>
+      <div id="picker-map" class="map sticky"></div>
+    </form>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+</body>
+</html>

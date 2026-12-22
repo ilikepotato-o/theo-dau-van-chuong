@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý tác phẩm · Theo dấu văn chương</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <script type="module" src="../js/pages/admin-works.js"></script>
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container section">
+    <h1>Quản lý tác phẩm</h1>
+    <div class="admin-layout">
+      <section class="panel">
+        <h2 id="form-title">Thêm tác phẩm</h2>
+        <!-- Một form dùng cho cả Thêm mới và Sửa; mỗi ô có name trùng tên trường trong Firestore -->
+        <form id="work-form" class="form" novalidate>
+          <label class="field">Tên tác phẩm *<input name="title" maxlength="200"><small class="field-error"></small></label>
+          <label class="field">Tác giả *<input name="author" maxlength="100"><small class="field-error"></small></label>
+          <div class="form-grid">
+            <label class="field">Thể loại *<select name="genre"></select><small class="field-error"></small></label>
+            <label class="field">Giai đoạn *<select name="period"></select><small class="field-error"></small></label>
+          </div>
+          <label class="field">Năm sáng tác<input name="year" type="number" inputmode="numeric"><small class="field-error"></small></label>
+          <label class="field">Tóm tắt * (20–2000 ký tự)<textarea name="summary" maxlength="2000"></textarea><small class="field-error"></small></label>
+          <label class="field">Link ảnh bìa (https://…)<input name="coverUrl" type="url"><small class="field-error"></small></label>
+          <label class="check"><input name="inTextbook" type="checkbox"> Có trong SGK Ngữ văn</label>
+          <label class="check"><input name="featured" type="checkbox"> Hiện ở mục nổi bật trang chủ</label>
+          <div class="row"><button id="save-btn" class="btn" type="submit">Lưu tác phẩm</button><button id="cancel-btn" class="btn btn-outline hidden" type="button">Hủy sửa</button></div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Danh sách tác phẩm</h2>
+        <div id="table-box" class="table-wrap"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+</body>
+</html>

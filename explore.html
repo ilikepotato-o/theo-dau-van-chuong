@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khám phá · Theo dấu văn chương</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="css/global.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script type="module" src="js/pages/explore.js"></script>
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container section">
+    <h1>Khám phá bản đồ văn học</h1>
+
+    <!-- Bộ lọc: gõ hoặc chọn là kết quả cập nhật ngay, không cần bấm nút -->
+    <form id="filters" class="filters" role="search">
+      <input class="input" name="q" type="search" placeholder="Tác phẩm, tác giả, địa danh…" aria-label="Từ khóa">
+      <select class="input" name="period" aria-label="Giai đoạn văn học"></select>
+      <select class="input" name="genre" aria-label="Thể loại"></select>
+      <select class="input" name="province" aria-label="Tỉnh, thành phố"></select>
+      <select class="input" name="sort" aria-label="Sắp xếp">
+        <option value="title">Tên A → Z</option>
+        <option value="year-asc">Năm: cũ → mới</option>
+        <option value="year-desc">Năm: mới → cũ</option>
+      </select>
+    </form>
+
+    <!-- Chỉ hiện trên màn hình nhỏ: chuyển giữa Bản đồ và Danh sách -->
+    <div class="view-toggle row">
+      <button class="btn btn-sm" type="button" data-view-btn="map">Bản đồ</button>
+      <button class="btn btn-sm btn-outline" type="button" data-view-btn="list">Danh sách</button>
+    </div>
+
+    <p id="summary" class="muted"></p>
+    <div id="explore" class="split explore" data-view="map">
+      <div id="explore-map" class="map"></div>
+      <div id="result-list" class="result-list"></div>
+    </div>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===== HÀM DÙNG CHUNG =====
+    // Đã đăng nhập hay chưa
+    function signedIn() {
+      return request.auth != null;
+    }
+    // Người đang thao tác có phải chủ của uid này không
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    // Có phải quản trị viên không: đọc trường role trong hồ sơ của chính người đó
+    function isAdmin() {
+      return signedIn()
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    // ===== HỒ SƠ NGƯỜI DÙNG =====
+    match /users/{uid} {
+      allow read: if isSelf(uid) || isAdmin();
+      // Khi đăng ký chỉ được tạo hồ sơ của chính mình, vai trò bắt buộc là 'user'
+      allow create: if isSelf(uid) && request.resource.data.role == 'user';
+      // Được sửa hồ sơ của mình nhưng không được tự đổi vai trò
+      allow update: if isSelf(uid) && request.resource.data.role == resource.data.role;
+      allow delete: if false;
+
+      // Hành trình văn học: chỉ chủ tài khoản được đọc và ghi
+      match /favorites/{workId} {
+        allow read, write: if isSelf(uid);
+      }
+    }
+
+    // ===== TÁC PHẨM =====
+    // Ai cũng xem được, chỉ quản trị viên được thêm, sửa, xóa
+    match /works/{workId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // ===== YÊU CẦU THÊM ĐỊA DANH =====
+    match /requests/{reqId} {
+      // Người gửi xem yêu cầu của mình, quản trị viên xem tất cả
+      allow read: if isAdmin()
+        || (signedIn() && resource.data.userId == request.auth.uid);
+
+      // Tạo mới: người gửi phải là chính mình, trạng thái ban đầu bắt buộc 'pending'
+      allow create: if signedIn()
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.status == 'pending';
+
+      // Người gửi chỉ sửa khi yêu cầu còn chờ duyệt và không được tự đổi trạng thái.
+      // Quản trị viên được duyệt hoặc từ chối.
+      allow update: if isAdmin()
+        || (signedIn()
+            && resource.data.userId == request.auth.uid
+            && resource.data.status == 'pending'
+            && request.resource.data.status == 'pending'
+            && request.resource.data.userId == request.auth.uid);
+
+      // Người gửi chỉ hủy được yêu cầu còn chờ duyệt
+      allow delete: if isAdmin()
+        || (signedIn()
+            && resource.data.userId == request.auth.uid
+            && resource.data.status == 'pending');
+    }
+
+    // ===== CẢM NHẬN VÀ CHẤM SAO =====
+    // Mã document có dạng workId_uid, nên mỗi người chỉ có 1 cảm nhận cho 1 tác phẩm
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create, update: if signedIn()
+        && reviewId == request.resource.data.workId + '_' + request.auth.uid
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.rating is number
+        && request.resource.data.rating >= 1
+        && request.resource.data.rating <= 5;
+      allow delete: if isAdmin()
+        || (signedIn() && resource.data.userId == request.auth.uid);
+    }
+  }
+}

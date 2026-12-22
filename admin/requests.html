@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duyệt yêu cầu · Theo dấu văn chương</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="../css/global.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script type="module" src="../js/pages/admin-requests.js"></script>
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container section">
+    <h1>Duyệt yêu cầu thêm địa danh</h1>
+    <div class="row">
+      <select id="status-filter" class="input input-sm" aria-label="Lọc theo trạng thái">
+        <option value="">Mọi trạng thái</option>
+      </select>
+      <strong id="summary"></strong>
+    </div>
+
+    <div class="split section map-first">
+      <div id="request-list" class="stack"></div>
+      <div id="review-map" class="map sticky" aria-label="Vị trí của yêu cầu đang xem"></div>
+    </div>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+</body>
+</html>

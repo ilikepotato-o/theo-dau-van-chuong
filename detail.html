@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết tác phẩm · Theo dấu văn chương</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="css/global.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script type="module" src="js/pages/detail.js"></script>
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container section">
+    <div id="page-state"></div>
+    <!-- Thẻ có data-field được JS điền chữ từ trường cùng tên; .user-only chỉ hiện khi đã đăng nhập -->
+    <article id="work" class="hidden">
+      <div class="split">
+        <div>
+          <p class="muted"><span data-field="genre"></span> · <span data-field="period"></span></p>
+          <h1 data-field="title"></h1>
+          <p>Tác giả: <strong data-field="author"></strong> · Năm sáng tác: <span data-field="year"></span></p>
+          <p data-field="summary"></p>
+          <div class="row"><button id="save-btn" class="btn" type="button">Lưu vào hành trình</button>
+            <a id="suggest-link" class="btn btn-outline" href="create-edit.html">Đề xuất thêm địa danh</a><span id="textbook" class="badge hidden">Có trong SGK Ngữ văn</span></div>
+        </div>
+        <div id="detail-map" class="map map-sm"></div>
+      </div>
+
+      <section class="section">
+        <h2>Địa danh trong tác phẩm</h2>
+        <div id="place-list" class="stack"></div>
+      </section>
+
+      <section class="section">
+        <h2>Cảm nhận <span id="rating-avg" class="muted"></span></h2>
+        <p class="guest-only"><a id="login-link" href="login.html">Đăng nhập</a> để viết cảm nhận.</p>
+        <form id="review-form" class="panel form user-only" novalidate>
+          <label class="field">Chấm điểm<select name="rating"><option value="">Chọn số sao</option><option value="5">★★★★★ Tuyệt vời</option><option value="4">★★★★ Hay</option><option value="3">★★★ Khá</option><option value="2">★★ Bình thường</option><option value="1">★ Chưa thích</option></select><small class="field-error"></small></label>
+          <label class="field">Cảm nhận của bạn (10–500 ký tự)<textarea name="content" maxlength="500"></textarea><small class="field-error"></small></label>
+          <button id="review-btn" class="btn" type="submit">Gửi cảm nhận</button>
+        </form>
+        <div id="review-list" class="stack"></div>
+      </section>
+    </article>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+</body>
+</html>
